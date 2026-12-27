@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="362" viewBox="0 0 820 362">
+<title>Repeated scores for four interview answers</title>
+<rect width="820" height="362" rx="16" fill="#10243b"/>
+<g font-family="Arial, sans-serif" fill="#f3f8ff" font-size="15">
+<text x="26" y="38" font-size="24" text-anchor="start">How much did scores vary across five runs?</text>
+<text x="26" y="65" font-size="15" text-anchor="start">Each dot represents one evaluation. Outlined dots mark the two matching records.</text>
+<text x="765" y="100" font-size="15" text-anchor="middle">Mean</text>
+<text x="233" y="100" font-size="15" text-anchor="middle">33</text>
+<path d="M233 111v196" stroke="#29445d"/>
+<text x="279" y="100" font-size="15" text-anchor="middle">34</text>
+<path d="M279 111v196" stroke="#29445d"/>
+<text x="325" y="100" font-size="15" text-anchor="middle">35</text>
+<path d="M325 111v196" stroke="#29445d"/>
+<text x="371" y="100" font-size="15" text-anchor="middle">36</text>
+<path d="M371 111v196" stroke="#29445d"/>
+<text x="417" y="100" font-size="15" text-anchor="middle">37</text>
+<path d="M417 111v196" stroke="#29445d"/>
+<text x="463" y="100" font-size="15" text-anchor="middle">38</text>
+<path d="M463 111v196" stroke="#7b9eae"/>
+<text x="509" y="100" font-size="15" text-anchor="middle">39</text>
+<path d="M509 111v196" stroke="#29445d"/>
+<text x="555" y="100" font-size="15" text-anchor="middle">40</text>
+<path d="M555 111v196" stroke="#29445d"/>
+<text x="601" y="100" font-size="15" text-anchor="middle">41</text>
+<path d="M601 111v196" stroke="#29445d"/>
+<text x="647" y="100" font-size="15" text-anchor="middle">42</text>
+<path d="M647 111v196" stroke="#29445d"/>
+<text x="693" y="100" font-size="15" text-anchor="middle">43</text>
+<path d="M693 111v196" stroke="#29445d"/>
+<text x="26" y="140" font-size="15" text-anchor="start">A   Original</text>
+<text x="765" y="140" font-size="17" text-anchor="middle">36.6</text>
+<circle cx="463" cy="126" r="7" fill="#52dfc5"><title>A-01 scored 38</title></circle>
+<circle cx="417" cy="135" r="7" fill="#52dfc5"><title>A-02 scored 37</title></circle>
+<circle cx="279" cy="135" r="7" fill="#52dfc5"><title>A-03 scored 34</title></circle>
+<circle cx="463" cy="144" r="7" fill="#52dfc5"><title>A-04 scored 38</title></circle>
+<circle cx="371" cy="135" r="7" fill="#52dfc5"><title>A-05 scored 36</title></circle>
+<text x="26" y="189" font-size="15" text-anchor="start">B   Reversed policy</text>
+<text x="765" y="189" font-size="17" text-anchor="middle">34.6</text>
+<circle cx="279" cy="184" r="7" fill="#52dfc5"><title>B-01 scored 34</title></circle>
+<circle cx="233" cy="175" r="7" fill="#52dfc5"><title>B-02 scored 33</title></circle>
+<circle cx="233" cy="193" r="7" fill="#52dfc5"><title>B-03 scored 33</title></circle>
+<circle cx="325" cy="184" r="7" fill="#52dfc5"><title>B-04 scored 35</title></circle>
+<circle cx="463" cy="184" r="7" fill="#52dfc5"><title>B-05 scored 38</title></circle>
+<text x="26" y="238" font-size="15" text-anchor="start">C   Named disciplines</text>
+<text x="765" y="238" font-size="17" text-anchor="middle">39.0</text>
+<circle cx="509" cy="224" r="7" fill="#52dfc5"><title>C-01 scored 39</title></circle>
+<circle cx="601" cy="233" r="7" fill="#52dfc5"><title>C-02 scored 41</title></circle>
+<circle cx="509" cy="242" r="7" fill="#52dfc5"><title>C-03 scored 39</title></circle>
+<circle cx="463" cy="224" r="7" fill="#52dfc5"><title>C-04 scored 38</title></circle>
+<circle cx="463" cy="242" r="7" fill="#10243b" stroke="#ffcb78" stroke-width="3"><title>C-05 scored 38</title></circle>
+<text x="26" y="287" font-size="15" text-anchor="start">D   Pilot plan</text>
+<text x="765" y="287" font-size="17" text-anchor="middle">39.6</text>
+<circle cx="463" cy="282" r="7" fill="#10243b" stroke="#ffcb78" stroke-width="3"><title>D-01 scored 38</title></circle>
+<circle cx="417" cy="282" r="7" fill="#52dfc5"><title>D-02 scored 37</title></circle>
+<circle cx="555" cy="273" r="7" fill="#52dfc5"><title>D-03 scored 40</title></circle>
+<circle cx="693" cy="282" r="7" fill="#52dfc5"><title>D-04 scored 43</title></circle>
+<circle cx="555" cy="291" r="7" fill="#52dfc5"><title>D-05 scored 40</title></circle>
+<text x="26" y="340" font-size="15" text-anchor="start">Total score out of 100   /   Displayed range 33–43</text>
+</g></svg>

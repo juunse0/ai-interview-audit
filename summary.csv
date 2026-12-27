@@ -1,0 +1,5 @@
+answer,n,min,max,sample_sd,mean_absolute_gap,mean_strategy,mean_income,mean_ref,mean_evidence,mean_total
+A,5,34,38,1.673,2,12.6,9.8,6.6,7.6,36.6
+B,5,33,38,2.074,2.4,12.6,9.2,6.8,6,34.6
+C,5,38,41,1.225,1.4,13,10.6,7.6,7.8,39
+D,5,37,43,2.302,2.8,13,10.2,6.6,9.8,39.6
